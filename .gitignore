@@ -1,5 +1,7 @@
 build
 dist
+.vscode/launch.json
+.vscode/settings.json
 
 
 ## Ignore Visual Studio temporary files, build results, and
