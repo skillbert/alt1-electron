@@ -3,9 +3,12 @@
 	"version": "0.0.1",
 	"description": "Lightweight cross-platform client for Alt1 Toolkit apps",
 	"main": "index.ts",
+	"engines": {
+		"node": ">=22.12.0"
+	},
 	"scripts": {
-		"build": "node --experimental-strip-types ./node_modules/webpack/bin/webpack.js",
-		"release": "npm run build -- -p",
+		"build": "webpack",
+		"release": "npm run build -- --env production",
 		"watch": "npm run build -- --watch",
 		"ui": "electron --inspect=9228 ./dist/alt1lite.bundle.js",
 		"native": "npm run nativerelease -- --debug",
@@ -30,7 +33,7 @@
 		"autobind-decorator": "^2.4.0",
 		"classnames": "^2.2.6",
 		"css-loader": "^5.0.1",
-		"electron-rebuild": "^3.2.7",
+		"@electron/rebuild": "^4.2.0",
 		"file-loader": "^6.2.0",
 		"json-loader": "^0.5.7",
 		"nan": "^2.14.2",
@@ -50,5 +53,10 @@
 		"node-fetch": "^2.6.1",
 		"react": "^17.0.1",
 		"react-dom": "^17.0.1"
+	},
+	"overrides": {
+		"@alt1/font-loader": {
+			"sharp": "^0.34.3"
+		}
 	}
 }

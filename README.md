@@ -3,7 +3,7 @@
 This project is an experimental rewrite of the Alt1 Toolkit in Typescript, Electron and React. The project is currently in an experimental state, it is not clear yet if this could become a replacement for C# Alt1.
 
 # Build
-You need a working nodejs installation including nodejs native build tools (is an option during installation) in order to compile Alt1.
+You need Node.js 22.12 or newer, including native build tools (an option during installation), in order to compile Alt1.
 ```sh
 # Install dependencies
 npm i
@@ -13,7 +13,7 @@ npm i
 # You can then build and debug using that project and IDE
 npm run native
 
-# auto-build typescript/webpack (requires nodejs >22.6)
+# auto-build TypeScript/webpack
 npm run watch
 
 # Run
@@ -25,24 +25,23 @@ npm run ui
 - [libxcb](https://xcb.freedesktop.org/) with the Composite and SHM extensions
 - [libxcb-wm](https://gitlab.freedesktop.org/xorg/lib/libxcb-wm)
 - [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/)
-- [procps](http://procps-ng.sourceforge.net/)
 
 ### Arch (pacman)
 
 ```console
-# pacman -S pkg-config libxcb xcb-util-wm procps-ng
+# pacman -S pkg-config libxcb xcb-util-wm
 ```
 
 ### Debian/Ubuntu (apt)
 
 ```console
-# apt install pkg-config libxcb-dev libxcb-shm-dev libxcb-composite-dev libxcb-ewmh-dev libxcb-record-dev libxcb-shape-dev libprocps-dev
+# apt install pkg-config libxcb-dev libxcb-shm-dev libxcb-composite-dev libxcb-ewmh-dev libxcb-record-dev libxcb-shape-dev
 ```
 
 ### Gentoo (portage)
 
 ```console
-# emerge --ask --noreplace dev-util/pkgconf x11-libs/libxcb x11-libs/xcb-util-wm sys-process/procps
+# emerge --ask --noreplace dev-util/pkgconf x11-libs/libxcb x11-libs/xcb-util-wm
 ```
 
 # Why rewrite?
